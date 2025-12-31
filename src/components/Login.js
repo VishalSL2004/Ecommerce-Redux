@@ -28,12 +28,12 @@ const Login = () => {
     <div className="login-container">
       <div className="left-container">
         <h2>
-          Shalini <br /> Shop
+          Vish <br /> Shop
         </h2>
       </div>
       <div className="right-container col-md-6">
         <div className="login-main-container">
-        <h1 className="company-name">Shalini Shop</h1>
+        <h1 className="company-name">Vish Shop</h1>
           <h2>Login Here</h2>
           <input className="form-control mb-3" placeholder="Username" value={username} onChange={(e)=>setUsername(e.target.value)} required/>
           <input className="form-control mb-3" placeholder="Password" value={Password} onChange={(e) => setPassword(e.target.value)} required/>
@@ -42,6 +42,10 @@ const Login = () => {
           <button type="button" className="btn btn-sm btn-primary me-2" onClick={clearFields}>Clear</button>
           </div>
         </div>
+              <div className="mt-3">
+                username: admin | 
+              password: admin123
+              </div>
       </div>
     </div>
   );
