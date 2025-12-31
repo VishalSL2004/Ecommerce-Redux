@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Ecommerce-Redux/static/css/main.6173fc2d.css",
+    "main.js": "/Ecommerce-Redux/static/js/main.016f7f01.js",
+    "static/js/453.326d6322.chunk.js": "/Ecommerce-Redux/static/js/453.326d6322.chunk.js",
+    "index.html": "/Ecommerce-Redux/index.html",
+    "main.6173fc2d.css.map": "/Ecommerce-Redux/static/css/main.6173fc2d.css.map",
+    "main.016f7f01.js.map": "/Ecommerce-Redux/static/js/main.016f7f01.js.map",
+    "453.326d6322.chunk.js.map": "/Ecommerce-Redux/static/js/453.326d6322.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6173fc2d.css",
+    "static/js/main.016f7f01.js"
+  ]
+}
